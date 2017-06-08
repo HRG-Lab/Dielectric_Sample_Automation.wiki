@@ -1,0 +1,2 @@
+# Component Object Model
+The [Component Object Model (COM)](https://msdn.microsoft.com/en-us/library/windows/desktop/ms694363(v=vs.85).aspx) provides a language neutral API to interact with software installed on the computer. 
