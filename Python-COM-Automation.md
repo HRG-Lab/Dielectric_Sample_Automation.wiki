@@ -10,4 +10,4 @@ print(w)
 This example uses creates a win32com client object using the *Dispatch()* function, and sets the *Visible* property to *1*, launching Word. For programs like Word and Excel, there is a large amount of documentation available on how to access COM objects, as well as what functions are available. Many programs aren't as well documented, and in these cases it is often useful to generate Static Dispatch objects. 
 
 ## Static Dispatch (or Type Safe) objects
-[Static Dispatch objects]http://docs.activestate.com/activepython/3.3/pywin32/html/com/win32com/HTML/QuickStartClientCom.html) generate a .py file that contains support for a specific object. 
+[Static Dispatch objects](http://docs.activestate.com/activepython/3.3/pywin32/html/com/win32com/HTML/QuickStartClientCom.html) generate a .py file that contains support for a specific object. 
